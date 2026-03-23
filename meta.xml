@@ -1,0 +1,18 @@
+<meta>
+	<info author="VictorGS" name="Auth" version="1.0.0" type="script" />
+
+	<script src="client.lua" type="client" cache="false"/>
+	<script src="server.lua" type="server" cache="false"/>
+	<script src="assets/utils/editbox.lua" type="client" cache="false"/>
+	
+	<file src="assets/musica.mp3" />
+	
+	<file src="assets/images/login.png" cache="false" />
+	<file src="assets/images/register.png" cache="false" />
+	<file src="assets/images/button.png" cache="false" />
+	<file src="assets/images/sound.png" cache="false" />
+    <file src="assets/images/mute.png" cache="false" />
+	
+	<file src="assets/fonts/Inter-Bold.ttf" cache="false" />
+	<file src="assets/fonts/Inter-Medium.ttf" cache="false" />
+</meta>
